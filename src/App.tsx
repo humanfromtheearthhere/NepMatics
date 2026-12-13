@@ -14,6 +14,7 @@ import { PublicationsSection } from './components/PublicationsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { CustomCursor } from './components/CustomCursor';
+import { AnnouncementBanner } from './components/AnnouncementBanner';
 import { LoadingScreen } from './components/LoadingScreen';
 import { TempAdminPortal } from './components/TempAdminPortal';
 import { SiteConfigProvider } from './context/SiteConfigContext';
@@ -62,7 +63,8 @@ export default function App() {
 
   return (
     <SiteConfigProvider>
-      <div className="min-h-screen bg-white text-slate-900">
+      <div className="min-h-screen bg-white text-slate-950">
+        <AnnouncementBanner />
         <LoadingScreen />
         <CustomCursor />
 
